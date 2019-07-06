@@ -5,3 +5,8 @@
 Path looking in: <u>./src/images/svg/</u><br>
 Default className: <u>svg</u>
 > :svg(path="checkmark" className="svgClass svgClass2")
+
+## Filters
+
+### `:svg(file="fileName", class="addonClass")`
+Include svg element from `src/images/svg/*`.
