@@ -9,4 +9,4 @@ Default className: <u>svg</u>
 ## Filters
 
 ### `:svg(file="fileName", class="addonClass")`
-Include svg element from `src/images/svg/*`.
+Include svg element from `src/images/svg/`.
