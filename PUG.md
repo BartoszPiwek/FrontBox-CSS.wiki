@@ -14,4 +14,4 @@ Include svg element from `src/images/svg/`.
 ## Elements
 
 ### `.sr-only`
-> a.sr-only.sr-only-focusable(href="#goToElementId") Skip section
+> a.sr-only(href="#goToElementId") Skip section
