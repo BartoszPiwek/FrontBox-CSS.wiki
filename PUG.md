@@ -18,7 +18,7 @@ Include svg element from `src/images/svg/`.
 
 ### Email address
 ```text
-a.js_email.email-address.link.link--secondary(title="Email contact")
+a.js_email.email-address.link.link--primary(title="Email contact")
  span.email-address__text
   :text-reverse
    email@address.com
