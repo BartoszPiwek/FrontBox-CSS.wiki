@@ -15,3 +15,13 @@ Include svg element from `src/images/svg/`.
 
 ### `.sr-only`
 > a.sr-only(href="#goToElementId") Skip section
+
+### Email address
+```text
+a.js_email.email-address.link.link--secondary(title="Email contact")
+ span.email-address__text
+  :text-reverse
+   email@address.com
+ span.sr-only
+ | W celu zabezpieczenia przed SPAM, adres pisany od prawej do lewej
+```
