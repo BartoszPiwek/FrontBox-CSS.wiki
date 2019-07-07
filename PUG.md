@@ -10,3 +10,8 @@ Default className: <u>svg</u>
 
 ### `:svg(file="fileName", class="addonClass")`
 Include svg element from `src/images/svg/`.
+
+## Elements
+
+### `.sr-only`
+> a.sr-only.sr-only-focusable(href="#goToElementId") Skip section
